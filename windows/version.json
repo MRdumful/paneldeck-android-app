@@ -1,6 +1,6 @@
 {
- "version": 108,
- "size": 6374794,
- "sha256": "af51594cece80a31e3d08d32936f93af299de43c44b78e17cabce65ac4491933",
- "notes": "Komga in the menu: browse your server by library and series and read without importing; add to the library or save to this PC from there. Updates need no GitHub key any more. Panel view: small pictures set inside a bigger one are steps of their own, more blocks of framed pictures are taken apart, and a picture that wraps around another has the other one darkened."
+ "version": 109,
+ "size": 6378152,
+ "sha256": "8c65e9074d463a7e436293366b759ce80466a5c70090063f8998aafd688bed16",
+ "notes": "a copy in Program Files updates itself too: the new version is downloaded in the background and goes in when you exit PanelDeck, and Windows asks for permission once. Installing from a file works there as well."
 }
