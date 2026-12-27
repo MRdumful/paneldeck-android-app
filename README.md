@@ -6,4 +6,4 @@ A comic reader for `.cbz`, `.cbr`, `.zip` and `.rar` files.
 
 **Updates:** the app checks this page by itself and asks before it installs anything (Settings > PanelDeck > Automatic updates). No account is needed.
 
-This repository holds only the finished app. `version.json` says which build it is.
+This repository holds only the finished apps. `version.json` says which Android build it is. The `windows` folder is where PanelDeck for Windows looks for its updates.
