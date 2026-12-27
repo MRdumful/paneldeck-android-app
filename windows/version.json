@@ -1,6 +1,6 @@
 {
- "version": 109,
- "size": 6378152,
- "sha256": "8c65e9074d463a7e436293366b759ce80466a5c70090063f8998aafd688bed16",
- "notes": "a copy in Program Files updates itself too: the new version is downloaded in the background and goes in when you exit PanelDeck, and Windows asks for permission once. Installing from a file works there as well."
+ "version": 110,
+ "size": 6406493,
+ "sha256": "0431a297930fc0975944ce93fdff895ee738893b5d8e4bf8c30a380110b64292",
+ "notes": "Delete offers the Recycle Bin (files and library) or the library only. Komga: search the whole server from its page, pin libraries and series to the library page. Shorter right-click menus, with \"Show in its folder\" everywhere. \"What is new\" is shown once after an update."
 }
