@@ -1,6 +1,6 @@
 {
- "version": 111,
- "size": 6438902,
- "sha256": "3369be469077d76bb12b8d1f2ea25e4e8497284c5de4dd2f0506c07b7d0e67a8",
- "notes": "Translate button in the reader (T): Gemini with the person's own free key, letters are painted over and the translation set in their place, page / double / vertical / panel view, kept on disk; only free-tier models (Flash, then Flash-Lite when the day's allowance is used up). The loupe is removed."
+ "version": 112,
+ "size": 6440320,
+ "sha256": "ec8baaa1dd1c99543f440826b0b4636807cb096c2770d188d9ac5d1ae96d27df",
+ "notes": "Gemini and ComicVine requests go through the browser engine with Node over IPv4 as second way; the reason of a failed connection is shown."
 }
