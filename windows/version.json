@@ -1,6 +1,6 @@
 {
- "version": 114,
- "size": 6451412,
- "sha256": "8fbe406be0e6db017cbf5c5c4acd9805a9d001ad03ab21d2ddeb008355fba2e1",
- "notes": "Translate: no response schema (very slow on 3.8 Flash), lowest thinking level each model knows, the second free model is asked after 10 s, several pages at once, watchdog; balloon outline detection for clearing and fitting text."
+ "version": 115,
+ "size": 6455672,
+ "sha256": "9224501617bda7a93989153ec356ce6873d599df5dbf60e836a27d254f8bbe9b",
+ "notes": "page, panel and area screenshots include the translation; saved translations are re-lettered with the balloon finder; thick lettering recognised; fallback clean-up no longer cuts outlines."
 }
