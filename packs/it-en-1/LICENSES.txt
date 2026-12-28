@@ -1,0 +1,15 @@
+PanelDeck built-in translator, Italian to English. The files here are parts of other people's free software:
+
+rec.onnx, det.onnx, chars.txt   PaddleOCR PP-OCRv6 (small), PaddlePaddle Authors, Apache License 2.0; ONNX files from RapidAI/RapidOCR (Apache License 2.0).
+                                rec.onnx is changed: only the letters of European languages were kept in its last layer.
+ort.min.js, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm
+                                ONNX Runtime Web 1.27.0, Microsoft Corporation, MIT License.
+bergamot-translator.js, bergamot-translator-worker.wasm, model.bin, lex.bin, vocab.spm
+                                Firefox Translations (Bergamot) engine 0.6.0 and Italian-English model 2.0, Mozilla and the Bergamot project,
+                                Mozilla Public License 2.0; source: https://github.com/mozilla/translations
+words.txt                       word list taken from tesseract-ocr/tessdata_best (ita), Apache License 2.0; filtered.
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+MIT License: https://opensource.org/license/mit
+Mozilla Public License 2.0: https://www.mozilla.org/MPL/2.0/
+Notices of the parts inside the Bergamot engine are in THIRD_PARTY_LICENSES.txt.
