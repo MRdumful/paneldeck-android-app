@@ -1,6 +1,6 @@
 {
- "version": 113,
- "size": 6441774,
- "sha256": "3e15a0d237d93fc4fd6f1261d4b3420ff8cf8aa856aff2cdd7398f1d74b714b1",
- "notes": "Translate: overloaded model rests and the other free one takes over, retries by itself; key check uses the model list."
+ "version": 114,
+ "size": 6451412,
+ "sha256": "8fbe406be0e6db017cbf5c5c4acd9805a9d001ad03ab21d2ddeb008355fba2e1",
+ "notes": "Translate: no response schema (very slow on 3.8 Flash), lowest thinking level each model knows, the second free model is asked after 10 s, several pages at once, watchdog; balloon outline detection for clearing and fitting text."
 }
