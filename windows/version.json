@@ -1,6 +1,6 @@
 {
- "version": 116,
- "size": 6458493,
- "sha256": "cdc288e3923a4c9db835c1f8feef4980476befee2edeceef0f70b95f5e78bb97",
- "notes": "Translate: answers in other forms are read, unreadable or empty answers are asked for a second time, exact form for Flash-Lite, pages saved as empty are redone, a message when a page has no text."
+ "version": 117,
+ "size": 6507767,
+ "sha256": "ea0ea777ccd5a677a5001c1e145a03463887f97c68558f1dd55b730ad3190ec0",
+ "notes": "built-in translator Italian to English (PaddleOCR v6 small + Firefox Translations, separate 79 MB download, own folder); Gemini gets only the words of about ten pages in one request and betters them; modes: both, built-in only, Gemini with pictures."
 }
