@@ -1,6 +1,6 @@
 {
- "version": 110,
- "size": 6406493,
- "sha256": "0431a297930fc0975944ce93fdff895ee738893b5d8e4bf8c30a380110b64292",
- "notes": "Delete offers the Recycle Bin (files and library) or the library only. Komga: search the whole server from its page, pin libraries and series to the library page. Shorter right-click menus, with \"Show in its folder\" everywhere. \"What is new\" is shown once after an update."
+ "version": 111,
+ "size": 6438902,
+ "sha256": "3369be469077d76bb12b8d1f2ea25e4e8497284c5de4dd2f0506c07b7d0e67a8",
+ "notes": "Translate button in the reader (T): Gemini with the person's own free key, letters are painted over and the translation set in their place, page / double / vertical / panel view, kept on disk; only free-tier models (Flash, then Flash-Lite when the day's allowance is used up). The loupe is removed."
 }
