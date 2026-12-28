@@ -1,6 +1,6 @@
 {
- "version": 112,
- "size": 6440320,
- "sha256": "ec8baaa1dd1c99543f440826b0b4636807cb096c2770d188d9ac5d1ae96d27df",
- "notes": "Gemini and ComicVine requests go through the browser engine with Node over IPv4 as second way; the reason of a failed connection is shown."
+ "version": 113,
+ "size": 6441774,
+ "sha256": "3e15a0d237d93fc4fd6f1261d4b3420ff8cf8aa856aff2cdd7398f1d74b714b1",
+ "notes": "Translate: overloaded model rests and the other free one takes over, retries by itself; key check uses the model list."
 }
