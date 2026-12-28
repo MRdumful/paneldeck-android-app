@@ -1,6 +1,6 @@
 {
- "version": 115,
- "size": 6455672,
- "sha256": "9224501617bda7a93989153ec356ce6873d599df5dbf60e836a27d254f8bbe9b",
- "notes": "page, panel and area screenshots include the translation; saved translations are re-lettered with the balloon finder; thick lettering recognised; fallback clean-up no longer cuts outlines."
+ "version": 116,
+ "size": 6458493,
+ "sha256": "cdc288e3923a4c9db835c1f8feef4980476befee2edeceef0f70b95f5e78bb97",
+ "notes": "Translate: answers in other forms are read, unreadable or empty answers are asked for a second time, exact form for Flash-Lite, pages saved as empty are redone, a message when a page has no text."
 }
