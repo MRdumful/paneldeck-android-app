@@ -1,0 +1,18 @@
+PanelDeck built-in translator: languages. The files in these folders are parts of other people's free software:
+
+manga-1/    vision.onnx, prefill.onnx, step.onnx, vocab.json
+            Baberu OCR v1.2 by genshiai-daichi (https://huggingface.co/genshiai-daichi/baberu-ocr), Apache License 2.0.
+            Changed: the weights of vision.onnx were converted from 16-bit to 8-bit numbers; prefill.onnx returns only the last position.
+korean-1/, cyr-1/   rec.onnx, chars.txt
+            PaddleOCR PP-OCRv5 mobile recognition (Korean, Cyrillic), PaddlePaddle Authors, Apache License 2.0; ONNX files from GreatV/oar-ocr.
+ja-en-2/    enc.0 to enc.3 (one file in four parts), dec.onnx, enc-vocab.json, dec-vocab.json
+            fumetotranslate-manga-ja-translator by fumetodev (https://huggingface.co/fumetodev/fumetotranslate-manga-ja-translator), encoder adapted from
+            ModernBERT-ja, Apache License 2.0; 8-bit ONNX files as shipped with TranslateOffline-ja 1.0.0 (https://github.com/chentaot1/TranslateOffline-ja).
+??-en-1/    model.bin, lex.bin, vocab.spm
+            Firefox Translations models, Mozilla, Mozilla Public License 2.0; source: https://github.com/mozilla/translations
+            words.txt: word lists taken from tesseract-ocr/tessdata_best, Apache License 2.0; filtered.
+zh-en-1/    simple.txt: made from TSCharacters.txt of OpenCC (https://github.com/BYVoid/OpenCC), Apache License 2.0.
+
+The shared parts (it-en-1/) have their own LICENSES.txt.
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Mozilla Public License 2.0: https://www.mozilla.org/MPL/2.0/
