@@ -1,6 +1,6 @@
 {
- "version": 123,
- "size": 6665948,
- "sha256": "7b4b103b7d1b021e63a9110c8f4113dc7c921bf392a05623b0af14b7dc614ddf",
- "notes": "panel view splits rows of small panels set against a big picture (gutters that end inside it) and framed corner pictures. 447 other pages compared: one changed, for the better."
+ "version": 124,
+ "size": 6666583,
+ "sha256": "b35b2b5d5e917e354122931c67aec7cd6f4d3ec3423ac3e328133888185fc2f6",
+ "notes": "page bar full width again (a style of the translator settings, since v119, shared the class name of the page total and took half its row); bigger handle."
 }
