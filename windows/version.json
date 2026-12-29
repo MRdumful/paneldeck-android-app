@@ -1,6 +1,6 @@
 {
- "version": 121,
- "size": 6644966,
- "sha256": "fae953d60ab86111bf8b406c0a16f7be2b87ed441c9a394704f2a4aa78d12ffd",
- "notes": "a paired device knows all addresses of the PC (home, Tailscale), proves who answers before sending its key, and switches by itself; Android: Servers below Locations."
+ "version": 122,
+ "size": 6652385,
+ "sha256": "5fef12a16ac218d4b9b712ddc00bde21fc3f6bb209ff01fec2708126eef8e026",
+ "notes": "favorites kept the same on the PC and all connected devices, by book, including comics never opened there and changes made offline."
 }
