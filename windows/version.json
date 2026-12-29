@@ -1,6 +1,6 @@
 {
- "version": 120,
- "size": 6635782,
- "sha256": "9f11fe98c6335f79a65f8241a5fad3bbf48b02c364e933daefe0f56189edf1f0",
- "notes": "own server: the Windows app shares its library with paired devices (Komga-compatible, private networks only, code pairing), progress both ways, progress taken over from Komga; random folder covers show unread comics only."
+ "version": 121,
+ "size": 6644966,
+ "sha256": "fae953d60ab86111bf8b406c0a16f7be2b87ed441c9a394704f2a4aa78d12ffd",
+ "notes": "a paired device knows all addresses of the PC (home, Tailscale), proves who answers before sending its key, and switches by itself; Android: Servers below Locations."
 }
