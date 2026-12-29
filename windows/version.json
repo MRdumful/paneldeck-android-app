@@ -1,6 +1,6 @@
 {
- "version": 119,
- "size": 6585924,
- "sha256": "5688639b11a88df553f21c3069bbcbb51f7ef3f3d77543e1022f4df9070db598",
- "notes": "built-in translator reads Japanese, Korean and Chinese comics and 12 more languages, each a separate download, language recognised by itself; panel view: free-standing narration is one whole stop, article and letters pages in paragraph steps. 421 pages of 16 other comics compared: only text pages and one caption changed."
+ "version": 120,
+ "size": 6635782,
+ "sha256": "9f11fe98c6335f79a65f8241a5fad3bbf48b02c364e933daefe0f56189edf1f0",
+ "notes": "own server: the Windows app shares its library with paired devices (Komga-compatible, private networks only, code pairing), progress both ways, progress taken over from Komga; random folder covers show unread comics only."
 }
